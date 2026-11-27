@@ -425,7 +425,7 @@ def draw_hero(cv, x, y, w, h, kind):
         cv.fill_circle(cx + 40, y + 52, 4, WHITE)
         cv.fill_circle(cx + 60, y + 52, 4, WHITE)
         cv.fill_circle(cx + 80, y + 52, 4, WHITE)
-        cv.draw_text(x + 10, y + h - 14, "AT SEA", 1, WHITE)
+        cv.draw_text(x + 10, y + h - 14, "KUWAIT", 1, WHITE)
     elif kind == "tech":
         cv.fill_rect(x, y, w, h, NAVY)
         # rising chart bars, left
@@ -450,6 +450,8 @@ def draw_hero(cv, x, y, w, h, kind):
 # The Nvidia/Huang reinstatement is NOT used: it belongs to an earlier day.
 # Senegal's CAS ruling was Tue 24 Nov, so it is NOT used here either.
 # The Cairo tanker fire was Wed 25 Nov; the Nov 27 item is the detention.
+# COP31 opened earlier in November, so #34 is now the Marquez retirement,
+# announced Fri 27 Nov (Reuters: Ducati said Valencia is his final race).
 FEATURES = [
     (1, "MIDDLE EAST", "Reuters", "naval",
      "IRAN DENIES KUWAIT DRONE DEATHS",
@@ -488,7 +490,7 @@ FEATURES = [
 DIGEST = [
     (12, "HOUTHI DRONE HITS SAUDI REFINERY", "One Nepali worker killed at Jazan; output halted."),
     (13, "SAUDI HITS 50 HOUTHI TARGETS", "Riyadh says jets hit sites in Sanaa and Saada."),
-    (14, "RUSSIA FIRES 155 DRONES AT UKRAINE", "One killed in Zaporizhzhia; NATO jets scramble."),
+    (14, "RUSSIA FIRES 155 DRONES AT UKRAINE", "Kyiv says Russia fired 155 drones; one killed."),
     (15, "ZELENSKYY WARNS OF MASS STRIKE", "Kyiv says Russia readies strike on energy sites."),
     (16, "TRUMP URGES PUTIN TO END WAR", "Trump says he pressed Putin to stop aggression."),
     (17, "NORTH KOREA HALTS AID TO RUSSIA", "Pyongyang reportedly suspends military aid."),
@@ -508,7 +510,7 @@ DIGEST = [
     (31, "NIGER GUNMEN KILL 30", "Gunmen kill 30 and burn homes in Niger State."),
     (32, "CAIRO TANKER DRIVER DETAINED", "Prosecutors hold driver after fire killed 31."),
     (33, "UK NET MIGRATION FALLS TO 77,000", "Net migration drops to 77,000, figures show."),
-    (34, "COP31 OPENS IN ANTALYA", "Climate talks open in Turkiye on Friday."),
+    (34, "MARC MARQUEZ TO RETIRE", "MotoGP great to quit after 2026 season."),
     (35, "BLACK FRIDAY SHOPPERS HUNT DEALS", "US shoppers hunt bargains as budgets bite."),
 ]
 KPI_TEXT = "BRENT $97.71 • GOLD $3,565 • NIKKEI +2.1% • EBOLA 12,021 CASES • NZ 1 SEAT SHORT • KUWAIT 2 KILLED"
